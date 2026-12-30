@@ -1,7 +1,7 @@
 {
   "i18n": true,
   "type": "panel",
-  "style": {
+  "innerStyle": {
     "backgroundImage": "url(adapter/mpd/background.png)",
     "backgroundPosition": "top",
     "backgroundRepeat": "no-repeat",
